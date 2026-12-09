@@ -1,0 +1,7 @@
+1. Le dossier de travail contient les fichiers modifiés, git add prépare les fichiers et git commit enregistre les modifications.
+
+2. git status affiche l'état des fichiers avant et après leur ajout avec git add.
+
+3. Le message après -m permet de décrire les modifications effectuées.
+
+4. Git gère les versions d'un projet, tandis que GitHub permet de stocker et partager les dépôts en ligne.
